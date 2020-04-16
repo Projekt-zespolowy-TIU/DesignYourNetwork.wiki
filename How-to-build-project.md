@@ -5,4 +5,4 @@ Steps to build this project:
 2. In the main project directory: 
 * `mkdir build`
 * `cd ./build`
-* `conan install ..`
+* `conan install .. --build=missing`
